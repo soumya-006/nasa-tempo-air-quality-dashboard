@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9fafb;
+  color: #333;
+}
+
+nav {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+h2, h3 {
+  margin: 0.5rem 0;
+}

@@ -1,0 +1,56 @@
+{
+  "location": {
+    "city": "New York",
+    "state": "New York",
+    "lat": 40.7128,
+    "lon": -74.0060,
+    "coordinates": [-74.0060, 40.7128]
+  },
+  "current_conditions": {
+    "data_source": "NASA TEMPO Satellite (New York)",
+    "base_aqi": 120,
+    "satellite_status": "active",
+    "data_quality": "High",
+    "last_updated": "2025-10-05T09:30:00.000Z",
+    "primary_pollutant": "PM2.5"
+  },
+  "forecast": {
+    "pm25": [
+      {"day": "2025-10-05", "avg": 101, "min": 80, "max": 131},
+      {"day": "2025-10-06", "avg": 96, "min": 76, "max": 124},
+      {"day": "2025-10-07", "avg": 124, "min": 99, "max": 161},
+      {"day": "2025-10-08", "avg": 136, "min": 108, "max": 176},
+      {"day": "2025-10-09", "avg": 120, "min": 96, "max": 156},
+      {"day": "2025-10-10", "avg": 115, "min": 92, "max": 149},
+      {"day": "2025-10-11", "avg": 108, "min": 86, "max": 140}
+    ],
+    "pm10": [
+      {"day": "2025-10-05", "avg": 131, "min": 104, "max": 170},
+      {"day": "2025-10-06", "avg": 125, "min": 99, "max": 162},
+      {"day": "2025-10-07", "avg": 161, "min": 129, "max": 209},
+      {"day": "2025-10-08", "avg": 177, "min": 141, "max": 230},
+      {"day": "2025-10-09", "avg": 156, "min": 125, "max": 203},
+      {"day": "2025-10-10", "avg": 150, "min": 120, "max": 195},
+      {"day": "2025-10-11", "avg": 140, "min": 112, "max": 182}
+    ],
+    "o3": [
+      {"day": "2025-10-05", "avg": 181, "min": 145, "max": 236},
+      {"day": "2025-10-06", "avg": 172, "min": 137, "max": 224},
+      {"day": "2025-10-07", "avg": 223, "min": 178, "max": 290},
+      {"day": "2025-10-08", "avg": 244, "min": 195, "max": 317},
+      {"day": "2025-10-09", "avg": 216, "min": 173, "max": 281},
+      {"day": "2025-10-10", "avg": 207, "min": 166, "max": 269},
+      {"day": "2025-10-11", "avg": 194, "min": 155, "max": 252}
+    ]
+  },
+  "metadata": {
+    "model": "NASA TEMPO Enhanced Forecast v2.0",
+    "data_sources": ["NASA TEMPO Satellite", "Google Earth Engine"],
+    "coverage_area": "New York Metropolitan Area",
+    "generated_at": "2025-10-05T09:30:00.000Z",
+    "forecast_days": 7,
+    "spatial_resolution": "2-4 km",
+    "data_quality": "High",
+    "processing_source": "Google Colab"
+  }
+}
